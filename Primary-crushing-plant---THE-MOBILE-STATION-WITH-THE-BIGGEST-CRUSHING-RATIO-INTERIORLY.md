@@ -19,5 +19,5 @@ FEATURES:
 7, Flexible parking function, quickly access to the operating mode
 8, Globalization customer site service
 
-Manufactures [https://www.break-day.com](mobile crushers), stationary crushers, sand-making machines, grinding mills and complete plants that are widely used in mining, construction, highway, bridge, coal, chemical, metallurgy, refractory matter, etc.LIMING got ISO international quality system certification, European Union CE certification and Russian GOST certification.
+Manufactures [mobile crushers](https://www.break-day.com), stationary crushers, sand-making machines, grinding mills and complete plants that are widely used in mining, construction, highway, bridge, coal, chemical, metallurgy, refractory matter, etc.LIMING got ISO international quality system certification, European Union CE certification and Russian GOST certification.
 ***
